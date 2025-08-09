@@ -1,0 +1,9 @@
+blocks:
+- size
+- date 
+- name
+
+icons:
+  when: always
+  theme: fancy
+  separator: " "
